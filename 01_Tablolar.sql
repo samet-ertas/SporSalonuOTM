@@ -54,15 +54,5 @@ CREATE TABLE Odemeler (
 
 --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --
 
-CREATE TABLE Olcumler (
-    OlcumID INT PRIMARY KEY IDENTITY(1,1),
-    UyeID INT NOT NULL FOREIGN KEY REFERENCES Uyeler(UyeID) ON DELETE CASCADE,
-    OlcumTarihi DATE NOT NULL DEFAULT GETDATE(),
-    BoyCm DECIMAL(5,2) CHECK (BoyCm > 0),
-    Kilo DECIMAL(5,2) CHECK (Kilo > 0),
-    YagOrani DECIMAL(4,1) CHECK (YagOrani >= 0)
-);
-
---  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --
 
 
